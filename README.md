@@ -1,0 +1,1 @@
+# Teknik-Mnemonic-untuk-Mengingat-Rumus-Korelasi-Pearson
